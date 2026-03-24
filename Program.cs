@@ -1,2 +1,11 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿//Exemplo1.Executar();
+//Atv1.Executar();
+//Atv2.Executar();
+//Atv3.Executar();
+//Atv4.Executar();
+//atv5.Executar();
+//atv6.Executar();
+//Atv7.Executar();
+//atv8.Executar();
+//atv9.Executar();
+//atv10.Executar();
